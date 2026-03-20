@@ -18,7 +18,7 @@ const Register = () => {
     )
       return "Invalid Email";
           
-    if(!/^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*(\W|_)).{5,}$/.test(form.password)){
+    if(!(/^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*(\W|_)).{5,}$/).test(form.password)){
    return "Password must contain uppercase, lowercase, number, special character and be at least 6 characters long";
     }
      if (!form.age || isNaN(form.age) || form.age <= 0) return "Invalid age";

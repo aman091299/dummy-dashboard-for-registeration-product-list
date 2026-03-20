@@ -1,7 +1,7 @@
 //components/Sidebar.js
 
 import React from 'react';
-
+import Link from 'next/link';
 const Sidebar = () => {
     console.log("Inside side bar")
     return (
@@ -16,7 +16,9 @@ const Sidebar = () => {
                     <a href="#">
                         <i className="bx bxs-dashboard"></i>
                         <span className="text">
-                            Dashboard
+                        <Link href="/register">
+                        User Register link
+                          </Link>  
                         </span>
                     </a>
                 </li>
